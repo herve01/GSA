@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\GSA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\service\\connectionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\service\\connectionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\service\\communeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\service\\communeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\service\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\service\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\service\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\service\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\territoire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\territoire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\dao\\provincedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\dao\\provincedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\commune.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\commune.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\modelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\modelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\keyvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\keyvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\imagedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\imagedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\model\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\model\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\dao\\helper\\dbutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\dao\\helper\\dbutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\dao\\helper\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\dao\\helper\\dbconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\dao\\helper\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\dao\\helper\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.model\\dao\\dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A728C4A2-6364-4C69-BC36-B69B37E56E25}|GSA.Model\\GSA.Model.csproj|solutionrelative:gsa.model\\dao\\dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4E1D1C9-764F-40CB-8F71-5BF2F92E49BA}|GSA.Api\\GSA.Api.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4E1D1C9-764F-40CB-8F71-5BF2F92E49BA}|GSA.Api\\GSA.Api.csproj|solutionrelative:gsa.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54196848-8388-4A6C-9692-C190FB4A61BE}|GSA\\GSA.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{54196848-8388-4A6C-9692-C190FB4A61BE}|GSA\\GSA.csproj|solutionrelative:gsa\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54196848-8388-4A6C-9692-C190FB4A61BE}|GSA\\GSA.csproj|c:\\users\\hp\\source\\repos\\gsa\\gsa\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54196848-8388-4A6C-9692-C190FB4A61BE}|GSA\\GSA.csproj|solutionrelative:gsa\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConnectionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\ConnectionHelper.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Service\\ConnectionHelper.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\ConnectionHelper.cs",
+              "RelativeToolTip": "GSA.Model\\Service\\ConnectionHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:49:35.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Config.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\Config.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Service\\Config.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\Config.cs",
+              "RelativeToolTip": "GSA.Model\\Service\\Config.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:46:46.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CommuneService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\CommuneService.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Service\\CommuneService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\CommuneService.cs",
+              "RelativeToolTip": "GSA.Model\\Service\\CommuneService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:46:44.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CityService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\CityService.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Service\\CityService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Service\\CityService.cs",
+              "RelativeToolTip": "GSA.Model\\Service\\CityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:46:32.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProvinceDao.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\ProvinceDao.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Dao\\ProvinceDao.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\ProvinceDao.cs",
+              "RelativeToolTip": "GSA.Model\\Dao\\ProvinceDao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:45:33.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Territoire.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Territoire.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\Territoire.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Territoire.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\Territoire.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:44:48.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Commune.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Commune.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\Commune.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Commune.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\Commune.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:43:34.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\ModelBase.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\ModelBase.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\ModelBase.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\ModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:41:10.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KeyValue.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\KeyValue.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\KeyValue.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\KeyValue.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\KeyValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:41:08.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ImageData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\ImageData.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\ImageData.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\ImageData.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\ImageData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:41:05.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Enum.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\Enum.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Enum.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\Enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:40:53.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DbUtil.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\helper\\DbUtil.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Dao\\helper\\DbUtil.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\helper\\DbUtil.cs",
+              "RelativeToolTip": "GSA.Model\\Dao\\helper\\DbUtil.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:37:47.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbConfig.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\helper\\DbConfig.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Dao\\helper\\DbConfig.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\helper\\DbConfig.cs",
+              "RelativeToolTip": "GSA.Model\\Dao\\helper\\DbConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:37:26.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\helper\\Connection.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Dao\\helper\\Connection.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\helper\\Connection.cs",
+              "RelativeToolTip": "GSA.Model\\Dao\\helper\\Connection.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:37:08.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Address.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Model\\Address.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Model\\Address.cs",
+              "RelativeToolTip": "GSA.Model\\Model\\Address.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:35:05.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dao.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\Dao.cs",
+              "RelativeDocumentMoniker": "GSA.Model\\Dao\\Dao.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Model\\Dao\\Dao.cs",
+              "RelativeToolTip": "GSA.Model\\Dao\\Dao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:34:27.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "GSA.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA.Api\\appsettings.json",
+              "RelativeToolTip": "GSA.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-30T13:28:34.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "GSA\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA\\MainWindow.xaml",
+              "RelativeToolTip": "GSA\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T13:17:57.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\GSA\\GSA\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GSA\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\GSA\\GSA\\MainWindow.xaml.cs",
+              "RelativeToolTip": "GSA\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T13:17:56.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
